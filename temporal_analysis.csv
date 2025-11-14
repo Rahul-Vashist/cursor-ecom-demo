@@ -1,0 +1,4 @@
+order_month,orders,unique_customers,items_sold,total_revenue,total_profit,avg_order_value,delivered_orders,in_transit_orders,processing_orders,delivery_rate,total_reviews,avg_review_rating
+"2023-03","9","9","83","107548.95","21376.17","1854.29","8","0","1","88.89","28","4.82"
+"2023-02","11","11","120","183898.32","36106.81","2357.67","10","1","0","90.91","28","4.79"
+"2023-01","10","10","92","137848.73","25388.58","2223.37","10","0","0","100.0","30","4.77"

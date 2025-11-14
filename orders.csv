@@ -1,0 +1,31 @@
+order_id,customer_id,order_date,delivery_date,order_status,total_amount,tax_amount,shipping_cost,payment_method,payment_status,shipping_method,tracking_number
+O001,C001,2023-01-15,2023-01-18,Delivered,2499.99,199.99,15.00,Credit Card,Paid,Standard,TRK001-USA-2023
+O002,C002,2023-01-16,2023-01-22,Delivered,849.98,67.99,12.50,Debit Card,Paid,Express,TRK002-USA-2023
+O003,C003,2023-01-18,2023-01-25,Delivered,1299.99,103.99,45.00,WeChat Pay,Paid,International,TRK003-CHN-2023
+O004,C004,2023-01-19,2023-01-20,Delivered,4299.97,343.99,25.00,Credit Card,Paid,Priority Express,TRK004-GBR-2023
+O005,C005,2023-01-20,2023-01-27,Delivered,1249.98,99.99,18.00,Digital Wallet,Paid,Standard,TRK005-USA-2023
+O006,C006,2023-01-22,2023-02-01,Delivered,749.98,59.99,22.00,Credit Card,Paid,Standard,TRK006-ESP-2023
+O007,C007,2023-01-23,2023-01-24,Delivered,3499.97,279.99,0.00,Premium Account Credit,Paid,Overnight,TRK007-USA-2023
+O008,C008,2023-01-25,2023-02-02,Delivered,1999.98,159.99,20.00,Credit Card,Paid,Standard,TRK008-FRA-2023
+O009,C009,2023-01-26,2023-02-05,Delivered,899.97,71.99,30.00,SEPA Transfer,Paid,Standard,TRK009-DEU-2023
+O010,C010,2023-01-28,2023-02-08,Delivered,1349.99,107.99,28.00,Credit Card,Paid,Standard,TRK010-FRA-2023
+O011,C011,2023-02-01,2023-02-03,Delivered,2699.98,215.99,15.00,Bank Transfer,Paid,Priority Express,TRK011-ITA-2023
+O012,C012,2023-02-03,2023-02-15,Delivered,999.99,79.99,50.00,Credit Card,Paid,International,TRK012-JPN-2023
+O013,C013,2023-02-05,2023-02-20,Delivered,749.98,59.99,45.00,UPI,Paid,International,TRK013-IND-2023
+O014,C014,2023-02-07,2023-02-09,Delivered,1899.97,151.99,12.00,Credit Card,Paid,Priority Express,TRK014-ESP-2023
+O015,C015,2023-02-08,2023-02-09,Delivered,5499.95,439.99,0.00,Platinum Card,Paid,Overnight,TRK015-DEU-2023
+O016,C016,2023-02-10,2023-02-12,Delivered,3199.99,255.99,18.00,Credit Card,Paid,Priority Express,TRK016-ITA-2023
+O017,C017,2023-02-12,2023-02-22,Delivered,1149.99,91.99,48.00,Alipay,Paid,International,TRK017-CHN-2023
+O018,C018,2023-02-14,2023-02-28,In Transit,899.98,71.99,55.00,Credit Card,Paid,Standard,TRK018-BRA-2023
+O019,C019,2023-02-16,2023-02-25,Delivered,1599.98,127.99,25.00,Credit Card,Paid,Standard,TRK019-FRA-2023
+O020,C020,2023-02-18,2023-02-20,Delivered,2299.99,183.99,0.00,Credit Card,Paid,Priority Express,TRK020-SWE-2023
+O021,C001,2023-02-20,2023-02-22,Delivered,649.99,51.99,10.00,Credit Card,Paid,Express,TRK021-USA-2023
+O022,C002,2023-03-01,2023-03-05,Delivered,1349.98,107.99,15.00,Debit Card,Paid,Express,TRK022-USA-2023
+O023,C003,2023-03-03,2023-03-15,Processing,749.99,59.99,40.00,WeChat Pay,Pending,Standard,TRK023-CHN-2023
+O024,C004,2023-03-05,2023-03-06,Delivered,3499.98,279.99,20.00,Credit Card,Paid,Priority Express,TRK024-GBR-2023
+O025,C005,2023-03-07,2023-03-14,Delivered,1899.97,151.99,22.00,Digital Wallet,Paid,Standard,TRK025-USA-2023
+O026,C006,2023-03-09,2023-03-20,Delivered,999.98,79.99,28.00,Credit Card,Paid,Standard,TRK026-ESP-2023
+O027,C007,2023-03-11,2023-03-12,Delivered,2699.99,215.99,0.00,Premium Account Credit,Paid,Overnight,TRK027-USA-2023
+O028,C008,2023-03-13,2023-03-22,Delivered,1249.98,99.99,25.00,Credit Card,Paid,Standard,TRK028-FRA-2023
+O029,C009,2023-03-15,2023-03-28,Delivered,799.97,63.99,35.00,SEPA Transfer,Paid,Standard,TRK029-DEU-2023
+O030,C010,2023-03-17,2023-04-05,Delivered,1449.99,115.99,32.00,Credit Card,Paid,Standard,TRK030-FRA-2023

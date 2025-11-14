@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,country,state,city,postal_code,street_address,customer_segment,registration_date,total_orders,total_spent,lifetime_value,preferred_currency
+C001,John,Smith,john.smith@email.com,+1-555-0101,United States,New York,New York,10001,123 5th Avenue,Premium,2022-03-15,47,12450.89,12450.89,USD
+C002,Sarah,Johnson,sarah.johnson@email.com,+1-555-0102,United States,California,Los Angeles,90001,456 Hollywood Blvd,Standard,2022-05-22,23,4567.45,4567.45,USD
+C003,Michael,Chen,michael.chen@email.com,+86-10-5555-0103,China,Beijing,Beijing,100000,789 Chaoyang District,Standard,2022-07-10,15,3421.23,3421.23,CNY
+C004,Emma,Williams,emma.williams@email.com,+44-20-7555-0104,United Kingdom,England,London,EC1A1BB,321 Piccadilly,Premium,2022-02-03,52,18934.67,18934.67,GBP
+C005,James,Brown,james.brown@email.com,+1-555-0105,United States,Texas,Houston,77001,654 Main Street,Standard,2022-08-19,8,2156.78,2156.78,USD
+C006,Olivia,Martinez,olivia.martinez@email.com,+34-91-5555-0106,Spain,Madrid,Madrid,28001,987 Gran Via,Standard,2022-04-27,19,5234.12,5234.12,EUR
+C007,David,Anderson,david.anderson@email.com,+1-555-0107,United States,Washington,Seattle,98101,111 Pike Place,VIP,2021-12-05,89,34567.89,34567.89,USD
+C008,Sophie,Lambert,sophie.lambert@email.com,+33-1-5555-0108,France,Île-de-France,Paris,75001,222 Rue de Rivoli,Premium,2022-06-14,38,11234.56,11234.56,EUR
+C009,Lucas,Schmidt,lucas.schmidt@email.com,+49-30-5555-0109,Germany,Berlin,Berlin,10115,333 Kurfürstendamm,Standard,2022-09-01,12,3892.34,3892.34,EUR
+C010,Isabelle,Dubois,isabelle.dubois@email.com,+33-2-5555-0110,France,Bretagne,Rennes,35000,444 Rue de la Monnaie,Standard,2022-03-28,21,6234.78,6234.78,EUR
+C011,Marco,Rossi,marco.rossi@email.com,+39-06-5555-0111,Italy,Lazio,Rome,00100,555 Via Veneto,Premium,2022-01-12,44,13456.89,13456.89,EUR
+C012,Yuki,Tanaka,yuki.tanaka@email.com,+81-3-5555-0112,Japan,Tokyo,Tokyo,100-0001,666 Ginza,Standard,2022-10-03,9,2567.23,2567.23,JPY
+C013,Priya,Sharma,priya.sharma@email.com,+91-11-5555-0113,India,Delhi,New Delhi,110001,777 Connaught Place,Standard,2022-07-25,14,4123.45,4123.45,INR
+C014,Carlos,Garcia,carlos.garcia@email.com,+34-93-5555-0114,Spain,Catalonia,Barcelona,08002,888 Paseo de Gracia,Premium,2022-05-08,36,10567.34,10567.34,EUR
+C015,Anna,Mueller,anna.mueller@email.com,+49-89-5555-0115,Germany,Bavaria,Munich,80331,999 Marienplatz,VIP,2021-11-20,103,45678.90,45678.90,EUR
+C016,Alessandro,Ferrari,alessandro.ferrari@email.com,+39-02-5555-0116,Italy,Lombardy,Milan,20100,111 Via Montenapoleone,Premium,2022-02-14,41,12345.67,12345.67,EUR
+C017,Lisa,Wang,lisa.wang@email.com,+86-21-5555-0117,China,Shanghai,Shanghai,200001,222 Nanjing Road,Standard,2022-08-30,11,3234.56,3234.56,CNY
+C018,Paulo,Silva,paulo.silva@email.com,+55-11-5555-0118,Brazil,São Paulo,São Paulo,01311100,333 Avenida Paulista,Standard,2022-06-05,17,4892.34,4892.34,BRL
+C019,Sophie,Petit,sophie.petit@email.com,+33-4-5555-0119,France,Provence-Alpes-Côte d'Azur,Nice,06000,444 Promenade des Anglais,Standard,2022-04-18,24,7156.78,7156.78,EUR
+C020,Erik,Larsson,erik.larsson@email.com,+46-8-5555-0120,Sweden,Stockholm,Stockholm,10113,555 Strandvägen,Premium,2022-09-12,35,9876.54,9876.54,SEK
